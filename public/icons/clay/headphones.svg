@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img">
+  <title>Headphones</title>
+  <defs>
+    <radialGradient id="shadow">
+      <stop stop-color="#1a1836" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#1a1836" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="band" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#eee2ff"/>
+      <stop offset=".49" stop-color="#b6a2ff"/>
+      <stop offset="1" stop-color="#7c68d8"/>
+    </radialGradient>
+    <radialGradient id="pads" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#777b95"/>
+      <stop offset=".49" stop-color="#474b66"/>
+      <stop offset="1" stop-color="#282b43"/>
+    </radialGradient>
+    <radialGradient id="cup" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#eee2ff"/>
+      <stop offset=".49" stop-color="#b6a2ff"/>
+      <stop offset="1" stop-color="#7c68d8"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="49" cy="82" rx="32" ry="10" fill="url(#shadow)"/>
+  <path d="M20 55V46a28 28 0 0 1 56 0v9" fill="none" stroke="#5250a1" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 52v-8a28 28 0 0 1 56 0v8" fill="none" stroke="url(#band)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="15" y="46" width="22" height="30" rx="10" fill="#5350a9" transform="translate(1 4)"/>
+  <rect x="15" y="46" width="22" height="30" rx="10" fill="url(#cup)" stroke="#fff" stroke-opacity=".24" stroke-width="1.1"/>
+  <rect x="59" y="46" width="22" height="30" rx="10" fill="#5350a9" transform="translate(1 4)"/>
+  <rect x="59" y="46" width="22" height="30" rx="10" fill="url(#cup)" stroke="#fff" stroke-opacity=".24" stroke-width="1.1"/>
+  <rect x="27" y="49" width="10" height="26" rx="5" fill="url(#pads)"/>
+  <rect x="59" y="49" width="10" height="26" rx="5" fill="url(#pads)"/>
+</svg>

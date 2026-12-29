@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img">
+  <title>Map pin</title>
+  <defs>
+    <radialGradient id="shadow">
+      <stop stop-color="#1a1836" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#1a1836" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pin" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#ffd5d9"/>
+      <stop offset=".49" stop-color="#fa9da8"/>
+      <stop offset="1" stop-color="#dc657d"/>
+    </radialGradient>
+    <radialGradient id="center" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".49" stop-color="#f9eddd"/>
+      <stop offset="1" stop-color="#dec9b5"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="49" cy="84" rx="22" ry="10" fill="url(#shadow)"/>
+  <path d="M48 15c15 0 27 12 27 27 0 17-17 31-23 37a5.5 5.5 0 0 1-8 0c-6-6-23-20-23-37 0-15 12-27 27-27Z" fill="#a84566" transform="translate(1 3)"/>
+  <path d="M48 15c15 0 27 12 27 27 0 17-17 31-23 37a5.5 5.5 0 0 1-8 0c-6-6-23-20-23-37 0-15 12-27 27-27Z" fill="url(#pin)" stroke="#fff" stroke-opacity=".24" stroke-width="1.1"/>
+  <circle cx="48" cy="41" r="13" fill="#aa435d"/>
+  <circle cx="48" cy="42" r="10.8" fill="url(#center)"/>
+</svg>

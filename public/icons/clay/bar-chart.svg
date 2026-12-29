@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img">
+  <title>Bar chart</title>
+  <defs>
+    <radialGradient id="shadow">
+      <stop stop-color="#1a1836" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#1a1836" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="first" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#c1e5ff"/>
+      <stop offset=".49" stop-color="#79b6ff"/>
+      <stop offset="1" stop-color="#4b79df"/>
+    </radialGradient>
+    <radialGradient id="second" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#d2ffe9"/>
+      <stop offset=".49" stop-color="#87dbbd"/>
+      <stop offset="1" stop-color="#46a892"/>
+    </radialGradient>
+    <radialGradient id="third" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#eee2ff"/>
+      <stop offset=".49" stop-color="#b6a2ff"/>
+      <stop offset="1" stop-color="#7c68d8"/>
+    </radialGradient>
+    <radialGradient id="base" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".49" stop-color="#f2f5fa"/>
+      <stop offset="1" stop-color="#cbd1e2"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="49" cy="84" rx="34" ry="10" fill="url(#shadow)"/>
+  <rect x="17" y="51" width="15" height="24" rx="6" fill="#3b55a4" transform="translate(1 4)"/>
+  <rect x="17" y="51" width="15" height="24" rx="6" fill="url(#first)" stroke="#fff" stroke-opacity=".24" stroke-width="1.1"/>
+  <rect x="40" y="35" width="15" height="40" rx="6" fill="#287d73" transform="translate(1 4)"/>
+  <rect x="40" y="35" width="15" height="40" rx="6" fill="url(#second)" stroke="#fff" stroke-opacity=".24" stroke-width="1.1"/>
+  <rect x="63" y="17" width="15" height="58" rx="6" fill="#5350a9" transform="translate(1 4)"/>
+  <rect x="63" y="17" width="15" height="58" rx="6" fill="url(#third)" stroke="#fff" stroke-opacity=".24" stroke-width="1.1"/>
+  <rect x="12" y="73" width="72" height="7" rx="3.5" fill="#a8b0c5" transform="translate(1 2)"/>
+  <rect x="12" y="73" width="72" height="7" rx="3.5" fill="url(#base)" stroke="#fff" stroke-opacity=".24" stroke-width="1.1"/>
+</svg>

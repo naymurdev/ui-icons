@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img">
+  <title>Lock</title>
+  <defs>
+    <radialGradient id="shadow">
+      <stop stop-color="#1a1836" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#1a1836" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="body" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#ffe4a9"/>
+      <stop offset=".49" stop-color="#ffbc60"/>
+      <stop offset="1" stop-color="#e88239"/>
+    </radialGradient>
+    <radialGradient id="shackle" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".49" stop-color="#f2f5fa"/>
+      <stop offset="1" stop-color="#cbd1e2"/>
+    </radialGradient>
+    <radialGradient id="keyhole" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#777b95"/>
+      <stop offset=".49" stop-color="#474b66"/>
+      <stop offset="1" stop-color="#282b43"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="49" cy="82" rx="29" ry="10" fill="url(#shadow)"/>
+  <path d="M32 44V32a16 16 0 0 1 32 0v12" fill="none" stroke="#7a829c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 43V31a16 16 0 0 1 32 0v12" fill="none" stroke="url(#shackle)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="39" width="56" height="39" rx="13" fill="#bc5d29" transform="translate(1 4)"/>
+  <rect x="20" y="39" width="56" height="39" rx="13" fill="url(#body)" stroke="#fff" stroke-opacity=".24" stroke-width="1.1"/>
+  <path d="M48 49a6 6 0 0 1 3 11.2V67a3 3 0 0 1-6 0v-6.8A6 6 0 0 1 48 49Z" fill="url(#keyhole)"/>
+</svg>

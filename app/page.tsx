@@ -1,10 +1,12 @@
 import { Banner } from '@/components/website/banner';
 import { Container } from '@/components/website/container';
 import { ArrowUpRight, Blocks, Component } from 'lucide-react';
+import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import { GapPattern } from '@/components/website/gap-pattern';
 import NewItemsLoading from '@/components/website/new-items-loading';
 import Header from '@/components/website/header';
+import { ClayIconLibrary } from '@/components/website/clay-icon-library';
 
 type Profile = {
   href: string;
@@ -105,7 +107,7 @@ const allProjects = [
   },
 ];
 
-export const profiles: Profile[] = [
+const profiles: Profile[] = [
   {
     href: 'https://github.com/sitek94',
     alt: 'Maciek',
@@ -202,18 +204,24 @@ export default function Home() {
               universe with components, effects, design tools, and ready-to-use
               blocks, everything you need to build modern interfaces, faster.
             </p>
-            <div className='flex gap-2 justify-center items-center'>
+            <div className='flex flex-wrap gap-2 justify-center items-center'>
               <a
                 href='https://pro.ui-layouts.com/blocks'
                 className='flex items-center gap-2 w-fit sm:text-xl text-sm rounded-md shadow-lg shadow-orange-600 text-white bg-linear-to-b from-orange-500  to-orange-600 sm:px-4 px-2 py-3'
               >
                 <Blocks className='sm:w-6 sm:h-6 h-5 w-5' /> Premium Blocks
               </a>
-              <a
+              <Link
                 href='/components'
                 className='flex items-center gap-2 w-fit sm:text-xl text-sm rounded-md dark:shadow-none shadow-lg shadow-neutral-300 text-primary dark:border dark:bg-neutral-900 sm:px-4 px-2 py-3'
               >
                 <Component className='sm:w-6 sm:h-6 h-5 w-5' /> Browse Component
+              </Link>
+              <a
+                href='#icons'
+                className='flex w-fit items-center gap-2 rounded-md border bg-white px-4 py-2 font-medium text-primary hover:bg-neutral-50 dark:bg-neutral-900 dark:hover:bg-neutral-800'
+              >
+                Browse Icons
               </a>
             </div>
             <div className='flex w-fit mx-auto sm:items-center justify-center mt-5 sm:translate-x-8'>
@@ -315,6 +323,8 @@ export default function Home() {
             </div>
           </article>
 
+          <GapPattern />
+          <ClayIconLibrary />
           <GapPattern />
           <div className='flex flex-wrap justify-center items-center md:p-5 p-2 lg:gap-10 gap-5'>
             <a

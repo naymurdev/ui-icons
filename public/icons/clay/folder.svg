@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img">
+  <title>Folder</title>
+  <defs>
+    <radialGradient id="shadow">
+      <stop stop-color="#1a1836" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#1a1836" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="back" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#ffe4a9"/>
+      <stop offset=".49" stop-color="#ffbc60"/>
+      <stop offset="1" stop-color="#e88239"/>
+    </radialGradient>
+    <radialGradient id="front" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#ffe4a9"/>
+      <stop offset=".49" stop-color="#ffbc60"/>
+      <stop offset="1" stop-color="#e88239"/>
+    </radialGradient>
+    <radialGradient id="paper" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".49" stop-color="#f9eddd"/>
+      <stop offset="1" stop-color="#dec9b5"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="49" cy="83" rx="35" ry="10" fill="url(#shadow)"/>
+  <path d="M14 33c0-6 4-10 10-10h15c3 0 6 2 9 6l3 4h21c6 0 10 4 10 10v23c0 6-4 10-10 10H24c-6 0-10-4-10-10Z" fill="#bc5d29" transform="translate(1 4)"/>
+  <path d="M14 33c0-6 4-10 10-10h15c3 0 6 2 9 6l3 4h21c6 0 10 4 10 10v23c0 6-4 10-10 10H24c-6 0-10-4-10-10Z" fill="url(#back)" stroke="#fff" stroke-opacity=".24" stroke-width="1.1"/>
+  <rect x="28" y="34" width="43" height="21" rx="5" fill="url(#paper)" transform="rotate(-6 49 44)"/>
+  <path d="M24 43h56c5 0 8 4 7 9l-5 18c-1 5-5 8-10 8H23c-5 0-9-5-8-10l3-18c1-4 3-7 6-7Z" fill="#bc5d29" transform="translate(1 4)"/>
+  <path d="M24 43h56c5 0 8 4 7 9l-5 18c-1 5-5 8-10 8H23c-5 0-9-5-8-10l3-18c1-4 3-7 6-7Z" fill="url(#front)" stroke="#fff" stroke-opacity=".24" stroke-width="1.1"/>
+</svg>

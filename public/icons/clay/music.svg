@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img">
+  <title>Music</title>
+  <defs>
+    <radialGradient id="shadow">
+      <stop stop-color="#1a1836" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#1a1836" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="note" cx="25%" cy="12%" r="100%">
+      <stop stop-color="#eee2ff"/>
+      <stop offset=".49" stop-color="#b6a2ff"/>
+      <stop offset="1" stop-color="#7c68d8"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="49" cy="84" rx="29" ry="10" fill="url(#shadow)"/>
+  <path d="M36 29q0-5 5-6l30-7q6-1 6 5v40c0 6-6 11-13 11s-12-4-12-9c0-6 6-11 13-11q3 0 5 1V32l-27 6v30c0 6-6 11-13 11s-12-4-12-9c0-6 6-11 13-11q3 0 5 1Z" fill="#5350a9" transform="translate(1 4)"/>
+  <path d="M36 29q0-5 5-6l30-7q6-1 6 5v40c0 6-6 11-13 11s-12-4-12-9c0-6 6-11 13-11q3 0 5 1V32l-27 6v30c0 6-6 11-13 11s-12-4-12-9c0-6 6-11 13-11q3 0 5 1Z" fill="url(#note)" stroke="#fff" stroke-opacity=".24" stroke-width="1.1"/>
+</svg>

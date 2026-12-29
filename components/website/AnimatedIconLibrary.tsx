@@ -1,14 +1,16 @@
+"use client";
+
 import { AnimatedIconCard } from "./AnimatedIconCard";
-import { BellIcon } from "./icons/BellIcon";
-import { ChatIcon } from "./icons/ChatIcon";
-import { CloudSyncIcon } from "./icons/CloudSyncIcon";
-import { CompassIcon } from "./icons/CompassIcon";
-import { HeartPulseIcon } from "./icons/HeartPulseIcon";
-import { LightningIcon } from "./icons/LightningIcon";
-import { RocketIcon } from "./icons/RocketIcon";
-import { SearchIcon } from "./icons/SearchIcon";
-import { ShieldIcon } from "./icons/ShieldIcon";
-import { SparkleIcon } from "./icons/SparkleIcon";
+import { BellIcon } from "@/components/icons/BellIcon";
+import { ChatIcon } from "@/components/icons/ChatIcon";
+import { CloudSyncIcon } from "@/components/icons/CloudSyncIcon";
+import { CompassIcon } from "@/components/icons/CompassIcon";
+import { HeartPulseIcon } from "@/components/icons/HeartPulseIcon";
+import { LightningIcon } from "@/components/icons/LightningIcon";
+import { RocketIcon } from "@/components/icons/RocketIcon";
+import { SearchIcon } from "@/components/icons/SearchIcon";
+import { ShieldIcon } from "@/components/icons/ShieldIcon";
+import { SparkleIcon } from "@/components/icons/SparkleIcon";
 
 const cards = [
   {

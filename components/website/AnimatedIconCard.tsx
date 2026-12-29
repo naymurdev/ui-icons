@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion, type Variants } from "motion/react";
 import type { ReactNode } from "react";
 
 interface AnimatedIconCardProps {
@@ -7,7 +7,7 @@ interface AnimatedIconCardProps {
   icon: ReactNode;
 }
 
-const cardVariants = {
+const cardVariants: Variants = {
   idle: { boxShadow: "0 0 0 rgba(0,0,0,0)", y: 0 },
   hover: {
     boxShadow: "0 12px 30px rgba(15, 23, 42, 0.12)",
